@@ -142,8 +142,6 @@ Install Tkinter for your distribution (for example `python3-tk`).
 ## Contributing
 
 Issues and pull requests are welcome. Please describe the problem or the change clearly and, for bugs, include your operating system, Python version, and the conversion engine used.
-
-## License
 ## License
 
 Released under the MIT License. See [LICENSE](LICENSE).
